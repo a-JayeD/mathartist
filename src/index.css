@@ -6,50 +6,51 @@
 
 :root {
   color-scheme: light dark;
-  /* surfaces */
-  --paper: light-dark(#fbf6ec, #15120e);
-  --paper-2: light-dark(#f4ecdc, #1e1a14);
-  --card: light-dark(#fffdf8, #221d17);
-  --card-2: light-dark(#fff7e8, #2a241c);
-  --line: light-dark(#eadfcb, #3a3228);
-  --ink: light-dark(#211c16, #f6efe3);
-  --ink-2: light-dark(#5d5246, #c9bca9);
-  --ink-3: light-dark(#8b7f70, #93877a);
+  /* calm eye-soothing surfaces */
+  --paper: light-dark(#f3f6f2, #101718);
+  --paper-2: light-dark(#e8eee7, #172122);
+  --card: light-dark(#fbfcfa, #1a2527);
+  --card-2: light-dark(#eef3ed, #202d30);
+  --line: light-dark(#d5dfd4, #2d3e40);
+  --ink: light-dark(#1d2a28, #e6efec);
+  --ink-2: light-dark(#4e615d, #a5bab5);
+  --ink-3: light-dark(#768984, #7c948f);
 
-  /* rickshaw palette */
-  --sindoor: light-dark(#e2412b, #ff6a4d);
-  --sindoor-d: light-dark(#b52d1b, #e2412b);
-  --holud: light-dark(#f2a900, #ffc23d);
-  --holud-soft: light-dark(#fff1c9, #3a2c0c);
-  --shobuj: light-dark(#0e8a6c, #37cfa3);
-  --shobuj-soft: light-dark(#dcf3ea, #10302a);
-  --neel: light-dark(#2251c9, #8aa8ff);
-  --neel-soft: light-dark(#e3eaff, #172240);
-  --golapi: light-dark(#d6336c, #ff6f9d);
-  --golapi-soft: light-dark(#fde4ee, #3a1626);
+  /* calm botanical & coastal palette (mapped to existing token names) */
+  --sindoor: light-dark(#2a7b72, #57b8ab);
+  --sindoor-d: light-dark(#1d5c55, #3b968a);
+  --teal-soft: light-dark(#ddf0ed, #163331);
+  --holud: light-dark(#c7963a, #dfb665);
+  --holud-soft: light-dark(#f4ecd8, #2d2719);
+  --shobuj: light-dark(#3b8463, #63bd93);
+  --shobuj-soft: light-dark(#dfefe7, #163025);
+  --neel: light-dark(#3b6b9c, #7aa8db);
+  --neel-soft: light-dark(#e3edf7, #19293b);
+  --golapi: light-dark(#7a6696, #ad99c7);
+  --golapi-soft: light-dark(#ede8f4, #272034);
 
   --ok: var(--shobuj);
   --ok-soft: var(--shobuj-soft);
-  --bad: light-dark(#d4282f, #ff6b6b);
-  --bad-soft: light-dark(#fde6e5, #3a1517);
+  --bad: light-dark(#b35454, #d67e7e);
+  --bad-soft: light-dark(#f5e6e6, #321d1f);
 
   /* zone colours */
   --z-number: var(--sindoor);
   --z-algebra: var(--shobuj);
   --z-geometry: var(--neel);
-  --z-trig: light-dark(#d98a00, #ffc23d);
+  --z-trig: light-dark(#9f7836, #d4ae64);
   --z-measure: var(--golapi);
 
   --radius: 18px;
   --radius-sm: 12px;
-  --shadow: 0 1px 0 light-dark(rgba(60, 40, 10, 0.06), rgba(0, 0, 0, 0.4)), 0 10px 30px -12px light-dark(rgba(60, 40, 10, 0.25), rgba(0, 0, 0, 0.6));
-  --shadow-pop: 0 5px 0 light-dark(rgba(60, 40, 10, 0.18), rgba(0, 0, 0, 0.55));
+  --shadow: 0 1px 0 light-dark(rgba(20, 48, 44, 0.06), rgba(0, 0, 0, 0.4)), 0 10px 30px -12px light-dark(rgba(20, 48, 44, 0.16), rgba(0, 0, 0, 0.55));
+  --shadow-pop: 0 4px 0 light-dark(rgba(20, 48, 44, 0.14), rgba(0, 0, 0, 0.45));
 
   --f-body: 'Hind Siliguri', 'Noto Sans Bengali', system-ui, sans-serif;
   --f-disp: 'Baloo Da 2', 'Hind Siliguri', system-ui, sans-serif;
 
-  /* paper grain texture */
-  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.33 0 0 0 0 0.15 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  /* subtle paper grain texture */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.25 0 0 0 0 0.38 0 0 0 0 0.35 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 :root[data-theme='light'] { color-scheme: light; }
 :root[data-theme='dark'] { color-scheme: dark; }

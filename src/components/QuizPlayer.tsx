@@ -122,7 +122,7 @@ export function QuizPlayer({
 
       if (stars >= 2 || accuracy >= 70) {
         playSound('win', sound)
-        const palette = ['#e2412b', '#f2a900', '#0e8a6c', '#2251c9', '#d6336c']
+        const palette = ['#2a7b72', '#dfb665', '#63bd93', '#7aa8db', '#ad99c7']
         setConfetti(
           Array.from({ length: 34 }, (_, i) => ({
             id: i,

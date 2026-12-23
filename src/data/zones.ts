@@ -17,7 +17,7 @@ export const ZONES: ZoneMeta[] = [
     title: 'সংখ্যা ও সেটের দুনিয়া',
     subtitle: 'বাস্তব সংখ্যার রহস্য, সংখ্যারেখা, ভেনচিত্র আর ফাংশনের জাদু',
     colorVar: 'var(--z-number)',
-    softVar: 'var(--bad-soft)',
+    softVar: 'var(--teal-soft)',
     symbol: 'ℝ',
   },
   {

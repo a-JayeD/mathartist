@@ -14,32 +14,32 @@ interface Palette {
 
 const PALETTES: Palette[] = [
   {
-    id: 'rickshaw',
-    name: 'রিকশা আর্ট',
-    bg: '#1c1424',
-    colors: ['#ff5a3c', '#ffc23d', '#37cfa3', '#ff6f9d', '#7aa2ff'],
-    guide: 'rgba(255,255,255,0.14)',
-  },
-  {
-    id: 'boishakh',
-    name: 'পহেলা বৈশাখ',
-    bg: '#fbf5e6',
-    colors: ['#d61c24', '#e2412b', '#f2a900', '#1d1612', '#0e8a6c'],
-    guide: 'rgba(180,45,27,0.16)',
-  },
-  {
     id: 'padma',
     name: 'নীল পদ্ম',
-    bg: '#0c192c',
-    colors: ['#48e5c2', '#64a6ff', '#ffd166', '#ff70a6', '#c7f9cc'],
-    guide: 'rgba(100,166,255,0.16)',
+    bg: '#10202b',
+    colors: ['#5ec4b6', '#7aa8db', '#dfc07b', '#a896c8', '#8fd3b5'],
+    guide: 'rgba(140,195,215,0.16)',
+  },
+  {
+    id: 'forest',
+    name: 'সবুজ অরণ্য',
+    bg: '#f2f6f0',
+    colors: ['#2a7b72', '#3b8463', '#3b6b9c', '#a8843b', '#7a6696'],
+    guide: 'rgba(42,123,114,0.16)',
+  },
+  {
+    id: 'twilight',
+    name: 'সন্ধ্যা আকাশ',
+    bg: '#181e2c',
+    colors: ['#7aa8db', '#ad99c7', '#63bd93', '#dfb665', '#87c5c9'],
+    guide: 'rgba(180,195,230,0.16)',
   },
   {
     id: 'alpona',
     name: 'সাদা আলপনা',
-    bg: '#8a1c26',
-    colors: ['#fffdf8', '#ffe49e', '#ffd166', '#fff2d6', '#ffb4a2'],
-    guide: 'rgba(255,253,248,0.18)',
+    bg: '#1c4445',
+    colors: ['#f4f8f6', '#e3d0a6', '#9ed6cb', '#d8e8e4', '#c5d7e8'],
+    guide: 'rgba(244,248,246,0.18)',
   },
 ]
 
@@ -65,7 +65,7 @@ function gcd(a: number, b: number): number {
 export function ArtStudio() {
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const [mode, setMode] = useState<ArtMode>('rose')
-  const [palId, setPalId] = useState<string>('rickshaw')
+  const [palId, setPalId] = useState<string>('padma')
   const [animate, setAnimate] = useState<boolean>(true)
   const phaseRef = useRef(0)
 
@@ -362,7 +362,7 @@ export function ArtStudio() {
       setRoseLayers(3)
     } else if (id === 'rickshaw') {
       setMode('spiro')
-      setPalId('rickshaw')
+      setPalId('forest')
       setSpiroR(150)
       setSpiroSmallR(42)
       setSpiroD(92)
@@ -373,7 +373,7 @@ export function ArtStudio() {
       setDivAngle(137.5)
     } else if (id === 'wave') {
       setMode('lissajous')
-      setPalId('rickshaw')
+      setPalId('twilight')
       setLissA(5)
       setLissB(4)
       setLissDelta(90)
