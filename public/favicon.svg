@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#e2412b"/>
+  <g transform="translate(32 32)" fill="#ffc23d">
+    <ellipse rx="5" ry="18" transform="rotate(0)"/>
+    <ellipse rx="5" ry="18" transform="rotate(45)"/>
+    <ellipse rx="5" ry="18" transform="rotate(90)"/>
+    <ellipse rx="5" ry="18" transform="rotate(135)"/>
+  </g>
+  <circle cx="32" cy="32" r="10" fill="#fbf6ec"/>
+  <text x="32" y="38" text-anchor="middle" font-size="18" font-weight="800" fill="#e2412b" font-family="serif">π</text>
+</svg>
